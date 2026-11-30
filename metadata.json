@@ -1,0 +1,6 @@
+{
+  "name": "PR Campaign Evaluation System",
+  "description": "Sistem evaluasi efektivitas kampanye kehumasan berbasis alur KPI: pengumpulan data Output-Outtakes-Outcomes, validasi otomatis, analisis keputusan, rekomendasi strategis, dan laporan akhir PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
